@@ -92,8 +92,8 @@ In retail and wholesale operations, high top-line revenue does not always transl
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/pritamkundu01/Vendor-Performance-and-Inventory-Analytics.git
+   cd Vendor-Performance-and-Inventory-Analytics
    ```
 
 2. **Install Required Python Libraries:**
